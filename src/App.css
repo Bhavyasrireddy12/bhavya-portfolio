@@ -1,0 +1,516 @@
+
+/* ==============================
+   PORTFOLIO GLOBAL STYLES
+============================== */
+
+main {
+  width: 100%;
+  overflow: hidden;
+}
+
+.portfolio-section {
+  width: min(1120px, 90%);
+  margin: 0 auto;
+  padding: 100px 0;
+  scroll-margin-top: 85px;
+}
+
+.section-heading {
+  margin-bottom: 42px;
+}
+
+.section-eyebrow {
+  display: inline-block;
+  color: #b58aff;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 14px;
+}
+
+.section-heading h2 {
+  color: #ffffff;
+  font-size: clamp(30px, 5vw, 46px);
+  font-weight: 700;
+  margin: 0 0 14px;
+}
+
+.section-heading > p {
+  color: #a09caf;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* ABOUT */
+
+.about-card {
+  background: linear-gradient(135deg, #171526, #11111c);
+  border: 1px solid rgba(170, 112, 255, 0.2);
+  border-radius: 20px;
+  padding: 40px;
+  line-height: 1.9;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.2);
+}
+
+.about-card h3 {
+  color: #ffffff;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.about-card p {
+  color: #b4b0c2;
+  font-size: 16px;
+  margin-bottom: 16px;
+}
+
+/* SKILLS */
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.skill-card {
+  background: #13131f;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+  padding: 28px;
+  transition: 0.3s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-5px);
+  border-color: #9868e9;
+}
+
+.skill-card h3 {
+  color: #ffffff;
+  font-size: 19px;
+  margin-bottom: 20px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  background: rgba(170, 112, 255, 0.12);
+  color: #c9aaff;
+  border: 1px solid rgba(170, 112, 255, 0.2);
+  border-radius: 30px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* EDUCATION AND INTERNSHIPS */
+
+.timeline {
+  display: grid;
+  gap: 22px;
+  border-left: 2px solid #6546a0;
+  padding-left: 28px;
+}
+
+.timeline-card {
+  position: relative;
+  background: #13131f;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 28px;
+}
+
+.timeline-card::before {
+  content: "";
+  position: absolute;
+  left: -37px;
+  top: 32px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #b58aff;
+  box-shadow: 0 0 15px #9868e9;
+}
+
+.timeline-date {
+  display: inline-block;
+  color: #b58aff;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.timeline-card h3 {
+  color: #ffffff;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.timeline-card p {
+  color: #aaa6b8;
+  line-height: 1.8;
+  margin-bottom: 10px;
+}
+
+.highlight-text {
+  display: inline-block;
+  color: #c9aaff;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+/* PROJECTS */
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.project-card {
+  background: linear-gradient(145deg, #171725, #11111b);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 20px;
+  padding: 30px;
+  transition: 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  border-color: #9868e9;
+  box-shadow: 0 15px 35px rgba(120, 75, 190, 0.12);
+}
+
+.featured-project {
+  grid-column: 1 / -1;
+  border-color: rgba(170, 112, 255, 0.4);
+  background: linear-gradient(135deg, #211735, #13131f);
+}
+
+.featured-label {
+  display: inline-block;
+  color: #c9aaff;
+  background: rgba(170, 112, 255, 0.15);
+  border-radius: 30px;
+  padding: 7px 13px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 18px;
+}
+
+.project-card h3 {
+  color: #ffffff;
+  font-size: 21px;
+  line-height: 1.5;
+  margin-bottom: 14px;
+}
+
+.project-card p {
+  color: #aaa6b8;
+  line-height: 1.8;
+  margin-bottom: 22px;
+}
+
+/* CERTIFICATIONS */
+
+.certifications-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.certificate-card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background: #13131f;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 15px;
+  padding: 22px;
+  transition: 0.3s ease;
+}
+
+.certificate-card:hover {
+  border-color: #9868e9;
+  transform: translateY(-3px);
+}
+
+.certificate-number {
+  color: #b58aff;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.certificate-card p {
+  color: #d5d1df;
+  line-height: 1.6;
+}
+
+/* ACHIEVEMENTS */
+
+.achievements-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.achievement-card {
+  background: #151421;
+  border: 1px solid rgba(170, 112, 255, 0.18);
+  border-radius: 18px;
+  padding: 28px;
+  transition: 0.3s ease;
+}
+
+.achievement-card:hover {
+  transform: translateY(-5px);
+  border-color: #9868e9;
+}
+
+.achievement-card h3 {
+  color: #c9aaff;
+  font-size: 20px;
+  margin-bottom: 14px;
+}
+
+.achievement-card p {
+  color: #aaa6b8;
+  line-height: 1.8;
+}
+
+/* CONTACT */
+
+.contact-card {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  background: #13131f;
+  border: 1px solid rgba(170, 112, 255, 0.2);
+  border-radius: 20px;
+  padding: 35px;
+}
+
+.contact-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #d7c2ff;
+  background: rgba(170, 112, 255, 0.12);
+  border: 1px solid rgba(170, 112, 255, 0.2);
+  border-radius: 10px;
+  padding: 13px 20px;
+  transition: 0.3s ease;
+}
+
+.contact-link:hover {
+  background: #7045b5;
+  color: #ffffff;
+}
+
+/* FOOTER */
+
+.portfolio-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 28px 5%;
+  border-top: 1px solid rgba(255, 255, 255, 0.09);
+  color: #9691a5;
+  font-size: 14px;
+}
+
+.portfolio-footer a {
+  color: #c9aaff;
+}
+
+.portfolio-footer a:hover {
+  color: #ffffff;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+  .portfolio-section {
+    width: 90%;
+    padding: 70px 0;
+  }
+
+  .skills-grid,
+  .projects-grid,
+  .certifications-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .featured-project {
+    grid-column: auto;
+  }
+
+  .achievements-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-card {
+    padding: 25px;
+  }
+
+  .skill-card,
+  .project-card,
+  .timeline-card {
+    padding: 22px;
+  }
+
+  .contact-card {
+    flex-direction: column;
+    padding: 22px;
+  }
+
+  .contact-link {
+    width: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  .portfolio-footer {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .portfolio-section {
+    padding: 55px 0;
+  }
+
+  .section-heading {
+    margin-bottom: 28px;
+  }
+
+  .section-heading h2 {
+    font-size: 30px;
+  }
+
+  .tag {
+    font-size: 12px;
+    padding: 7px 11px;
+  }
+
+  .certificate-card {
+    padding: 17px;
+  }
+}
+
+/* =================================
+   COMPLETE WEBSITE LIGHT MODE
+================================= */
+
+:root[data-theme="light"] body {
+  background: #f7f7fc;
+  color: #242033;
+}
+
+:root[data-theme="light"] #root {
+  background: #f7f7fc;
+}
+
+/* Sections */
+
+:root[data-theme="light"] .portfolio-section {
+  background: transparent;
+  color: #242033;
+}
+
+:root[data-theme="light"] .section-heading h2,
+:root[data-theme="light"] .about-card h3,
+:root[data-theme="light"] .skill-card h3,
+:root[data-theme="light"] .timeline-card h3,
+:root[data-theme="light"] .project-card h3 {
+  color: #282239;
+}
+
+:root[data-theme="light"] .section-heading p,
+:root[data-theme="light"] .about-card p,
+:root[data-theme="light"] .timeline-card p,
+:root[data-theme="light"] .project-card p,
+:root[data-theme="light"] .achievement-card p {
+  color: #625b70;
+}
+
+/* Cards */
+
+:root[data-theme="light"] .about-card,
+:root[data-theme="light"] .skill-card,
+:root[data-theme="light"] .timeline-card,
+:root[data-theme="light"] .project-card,
+:root[data-theme="light"] .certificate-card,
+:root[data-theme="light"] .achievement-card,
+:root[data-theme="light"] .contact-card {
+  background: #ffffff;
+  color: #282239;
+  border-color: #e8e0f2;
+  box-shadow: 0 8px 28px rgba(50, 35, 75, 0.06);
+}
+
+/* Skills */
+
+:root[data-theme="light"] .tag {
+  background: #f2eaff;
+  color: #7137bd;
+  border-color: #e2d2fa;
+}
+
+/* Highlight text */
+
+:root[data-theme="light"] .highlight-text,
+:root[data-theme="light"] .certificate-number,
+:root[data-theme="light"] .achievement-card h3 {
+  color: #7137bd;
+}
+
+/* Featured project */
+
+:root[data-theme="light"] .featured-project {
+  background: linear-gradient(135deg, #f3ebff, #ffffff);
+}
+
+:root[data-theme="light"] .featured-label {
+  background: #eee2ff;
+  color: #7137bd;
+}
+
+/* Certifications */
+
+:root[data-theme="light"] .certificate-card p {
+  color: #514765;
+}
+
+/* Contact */
+
+:root[data-theme="light"] .contact-link {
+  background: #f0e8ff;
+  color: #7137bd;
+  border-color: #d8c5fa;
+}
+
+:root[data-theme="light"] .contact-link:hover {
+  background: #7137bd;
+  color: #ffffff;
+}
+
+/* Footer */
+
+:root[data-theme="light"] .portfolio-footer {
+  color: #625b70;
+  border-top-color: #e5def2;
+}
+
+:root[data-theme="light"] .portfolio-footer a {
+  color: #7137bd;
+}
